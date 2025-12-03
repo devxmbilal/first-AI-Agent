@@ -1,0 +1,3 @@
+pip install google-genai
+pip install google-generativeai
+pip install openai langchain python-dotenv
